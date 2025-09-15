@@ -1,0 +1,118 @@
+{
+  "placeholderImages": [
+    {
+      "id": "service-consulting",
+      "description": "Business consulting session",
+      "imageUrl": "https://picsum.photos/seed/consulting/600/400",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "service-marketing",
+      "description": "Digital marketing strategy board",
+      "imageUrl": "https://picsum.photos/seed/marketing/600/400",
+      "imageHint": "strategy whiteboard"
+    },
+    {
+      "id": "service-finance",
+      "description": "Financial advisory charts",
+      "imageUrl": "https://picsum.photos/seed/finance/600/400",
+      "imageHint": "financial charts"
+    },
+    {
+      "id": "service-it",
+      "description": "IT solutions and server room",
+      "imageUrl": "https://picsum.photos/seed/it/600/400",
+      "imageHint": "server room"
+    },
+    {
+      "id": "service-hr",
+      "description": "Human resources team meeting",
+      "imageUrl": "https://picsum.photos/seed/hr/600/400",
+      "imageHint": "team meeting"
+    },
+    {
+      "id": "service-logistics",
+      "description": "Supply chain and logistics",
+      "imageUrl": "https://picsum.photos/seed/logistics/600/400",
+      "imageHint": "warehouse logistics"
+    },
+    {
+      "id": "team-jane-doe",
+      "description": "Profile picture of Jane Doe",
+      "imageUrl": "https://picsum.photos/seed/jane/200/200",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "team-john-smith",
+      "description": "Profile picture of John Smith",
+      "imageUrl": "https://picsum.photos/seed/john/200/200",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "team-emily-jones",
+      "description": "Profile picture of Emily Jones",
+      "imageUrl": "https://picsum.photos/seed/emily/200/200",
+      "imageHint": "woman profile"
+    },
+    {
+      "id": "team-michael-brown",
+      "description": "Profile picture of Michael Brown",
+      "imageUrl": "https://picsum.photos/seed/michael/200/200",
+      "imageHint": "man profile"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Client profile picture 1",
+      "imageUrl": "https://picsum.photos/seed/client1/100/100",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Client profile picture 2",
+      "imageUrl": "https://picsum.photos/seed/client2/100/100",
+      "imageHint": "professional headshot"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Client profile picture 3",
+      "imageUrl": "https://picsum.photos/seed/client3/100/100",
+      "imageHint": "person office"
+    },
+    {
+      "id": "blog-post-1",
+      "description": "Image for the first blog post",
+      "imageUrl": "https://picsum.photos/seed/blog1/800/450",
+      "imageHint": "business growth"
+    },
+    {
+      "id": "blog-post-2",
+      "description": "Image for the second blog post",
+      "imageUrl": "https://picsum.photos/seed/blog2/800/450",
+      "imageHint": "marketing strategy"
+    },
+    {
+      "id": "blog-post-3",
+      "description": "Image for the third blog post",
+      "imageUrl": "https://picsum.photos/seed/blog3/800/450",
+      "imageHint": "teamwork puzzle"
+    },
+    {
+      "id": "about-hero",
+      "description": "Image for the about page hero section",
+      "imageUrl": "https://picsum.photos/seed/about-hero/1200/500",
+      "imageHint": "office building"
+    },
+    {
+      "id": "why-choose-us",
+      "description": "Image for why choose us section",
+      "imageUrl": "https://picsum.photos/seed/why-us/600/400",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "contact-hero",
+      "description": "Image for the contact page",
+      "imageUrl": "https://picsum.photos/seed/contact-hero/600/400",
+      "imageHint": "person writing"
+    }
+  ]
+}
